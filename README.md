@@ -9,7 +9,7 @@
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Website-Visit_my_portfolio-00D2BE?style=for-the-badge&logo=vercel&logoColor=white)](https://vercelportfolio-lilac.vercel.app)
+[![Website](https://img.shields.io/badge/Website-Visit_my_portfolio-00D2BE?style=for-the-badge&logo=vercel&logoColor=white)](https://sandesh-saidapur.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandesh-saidapur-5011b5191/)
 [![Email](https://img.shields.io/badge/Email-Reach_out-e10600?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandesh.saidapur@gmail.com)
 [![Projects](https://img.shields.io/badge/Projects-View_repos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandesh-saidapur?tab=repositories)
@@ -26,7 +26,7 @@
 
 ### 🌐 New: my personal website is live
 
-**Take a lap around [vercelportfolio-lilac.vercel.app](https://vercelportfolio-lilac.vercel.app)** for my full CV, projects and experience in one place.
+**Take a lap around [sandesh-saidapur.vercel.app](https://sandesh-saidapur.vercel.app)** for my full CV, projects and experience in one place.
 
 </div>
 
@@ -128,7 +128,7 @@ Rugby · Football (soccer) · Cricket · Horseback riding · Sim racing · Motor
 
 ### 📬 Radio the pit wall
 
-[![Website](https://img.shields.io/badge/Website-vercelportfolio--lilac.vercel.app-00D2BE?style=flat-square&logo=vercel&logoColor=white)](https://vercelportfolio-lilac.vercel.app) &nbsp;
+[![Website](https://img.shields.io/badge/Website-sandesh--saidapur.vercel.app-00D2BE?style=flat-square&logo=vercel&logoColor=white)](https://sandesh-saidapur.vercel.app) &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sandesh--saidapur-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandesh-saidapur-5011b5191/) &nbsp;
 [![Email](https://img.shields.io/badge/sandesh.saidapur@gmail.com-e10600?style=flat-square&logo=gmail&logoColor=white)](mailto:sandesh.saidapur@gmail.com)
 
