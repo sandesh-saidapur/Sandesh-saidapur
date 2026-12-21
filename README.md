@@ -9,6 +9,7 @@
 
 <br/>
 
+[![Website](https://img.shields.io/badge/Website-Visit_my_portfolio-00D2BE?style=for-the-badge&logo=vercel&logoColor=white)](https://vercelportfolio-lilac.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandesh-saidapur-5011b5191/)
 [![Email](https://img.shields.io/badge/Email-Reach_out-e10600?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandesh.saidapur@gmail.com)
 [![Projects](https://img.shields.io/badge/Projects-View_repos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandesh-saidapur?tab=repositories)
@@ -21,13 +22,23 @@
 
 ---
 
+<div align="center">
+
+### 🌐 New: my personal website is live
+
+**Take a lap around [vercelportfolio-lilac.vercel.app](https://vercelportfolio-lilac.vercel.app)** for my full CV, projects and experience in one place.
+
+</div>
+
+---
+
 ### 🚦 Race status
 
 | | |
 |---|---|
 | 📍 **Base** | České Budějovice, Czechia → **relocating to Germany by January 2027** |
 | 🎯 **Target** | **Working student, internship and graduate roles in AI & data science, anywhere in Germany** |
-| 🛠️ **Now** | Building several **AI projects, soon to be pushed to GitHub** |
+| 🛠️ **Now** | Building **AI projects**, now landing on GitHub ([see repos](https://github.com/sandesh-saidapur?tab=repositories)) |
 | 🤝 **Open source** | **Contributing to open-source projects** |
 | 🌍 **Languages** | English C2 · German B1 (improving) |
 | ✅ **Work rights** | Eligible for part-time work (student visa) |
@@ -65,15 +76,19 @@
 
 - **Industrial image classification (Krones challenge):** EfficientNetV2-S model that checks returnable bottles for damage. Built with PyTorch and timm, optimized with ONNX and INT8 quantization.
 - **Student performance prediction (end-to-end ML):** XGBoost and CatBoost pipelines, MLflow and DagsHub tracking, Flask API, Streamlit interface, Docker, and AWS Elastic Beanstalk deployment.
-- **LSTM next-word predictor:** TensorFlow/Keras model with NLTK preprocessing and an interactive Streamlit app.
+- **[LSTM next-word predictor](https://github.com/sandesh-saidapur/LSTM_RNN_Next_word_predictor):** TensorFlow/Keras model with NLTK preprocessing and an interactive Streamlit app.
 - **Agentic AI and RAG:** LangGraph, LangChain, Model Context Protocol (MCP) and AI guardrails.
-- **More AI projects:** being cleaned up and pushed to GitHub soon.
+- **More AI projects:** see the featured repositories below.
 
 </details>
 
 <details>
 <summary><b>🏆 Featured repositories (click to expand)</b></summary>
 
+- 🤖 **[LangGraph Multimodal Agent Orchestration](https://github.com/sandesh-saidapur/langgraph-multimodal-agent-orchestration)**: supervisor agent that plans parallel specialists over text and images, with human approval, served via FastAPI
+- 🏁 **[Trackside 24](https://github.com/sandesh-saidapur/24HNBR_RAG)**: multimodal RAG race companion for the 24h Nürburgring, matching trackside media to timing data with cited answers
+- 🍯 **[AI-Agent Honeypot](https://github.com/sandesh-saidapur/ai-agent-honeypot)**: decoy MCP servers and AI-assistant API that log attacks on AI agents for later classification
+- 🏎 **[Lap Telemetry Analyser](https://github.com/sandesh-saidapur/lap-telemetry)**: F1 telemetry vehicle-dynamics analysis and a point-mass lap-time simulator
 - 🔬 **[AI Research Paper App](https://github.com/sandesh-saidapur/sandesh-saidapur-ai-research-paper-app-)**: interface for parsing and exploring AI research literature
 - 📊 **[Data Analytics Projects](https://github.com/sandesh-saidapur/DataAnalytics-Projects)**: exploratory data analysis, statistical modeling and analytical notebooks
 - ☁️ **[AWS Cloud Project](https://github.com/sandesh-saidapur/aws-project)**: cloud infrastructure and service deployment
@@ -103,8 +118,8 @@ Rugby · Football (soccer) · Cricket · Horseback riding · Sim racing · Motor
 ### 📈 Telemetry
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sandesh-saidapur&show_icons=true&theme=radical&count_private=true" height="170" alt="GitHub stats" />
-  <img src="https://github-readme-streak-stats.demolab.com/?user=sandesh-saidapur&theme=radical" height="170" alt="GitHub streak" />
+  <img src="./profile/stats.svg" height="170" alt="GitHub stats" />
+  <img src="./profile/streak.svg" height="170" alt="GitHub streak" />
 </div>
 
 ---
@@ -113,6 +128,7 @@ Rugby · Football (soccer) · Cricket · Horseback riding · Sim racing · Motor
 
 ### 📬 Radio the pit wall
 
+[![Website](https://img.shields.io/badge/Website-vercelportfolio--lilac.vercel.app-00D2BE?style=flat-square&logo=vercel&logoColor=white)](https://vercelportfolio-lilac.vercel.app) &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sandesh--saidapur-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandesh-saidapur-5011b5191/) &nbsp;
 [![Email](https://img.shields.io/badge/sandesh.saidapur@gmail.com-e10600?style=flat-square&logo=gmail&logoColor=white)](mailto:sandesh.saidapur@gmail.com)
 
